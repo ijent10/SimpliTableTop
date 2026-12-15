@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Fable & Folio Player",
+    "slug": "fable-folio-player",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.simplitabletop.player"
+    },
+    "android": {
+      "package": "com.simplitabletop.player"
+    },
+    "web": {
+      "bundler": "metro",
+      "name": "Fable & Folio PLAYER"
+    }
+  }
+}

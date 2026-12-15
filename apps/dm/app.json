@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "SimpliMaster",
+    "slug": "simplimaster",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.simplitabletop.dm"
+    },
+    "android": {
+      "package": "com.simplitabletop.dm"
+    },
+    "web": {
+      "bundler": "metro",
+      "name": "SimpliMaster"
+    }
+  }
+}

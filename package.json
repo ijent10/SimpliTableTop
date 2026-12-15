@@ -1,0 +1,27 @@
+{
+  "name": "simpli-tabletop",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dm": "npm run start --workspace @tabletop/dm",
+    "player": "npm run start --workspace @tabletop/player",
+    "dm:web": "npm run web --workspace @tabletop/dm",
+    "player:web": "npm run web --workspace @tabletop/player",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test packages/shared/tests/*.test.ts",
+    "check": "npm run typecheck && npm test",
+    "format": "prettier --write \"apps/**/*.{ts,tsx,json}\" \"packages/**/*.{ts,tsx,json}\" \"*.json\" \"*.md\"",
+    "format:check": "prettier --check \"apps/**/*.{ts,tsx,json}\" \"packages/**/*.{ts,tsx,json}\" \"*.json\" \"*.md\"",
+    "simplimaster": "npm run start --workspace @tabletop/dm",
+    "simplimaster:web": "npm run web --workspace @tabletop/dm"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.2",
+    "@types/react": "~19.2.0",
+    "prettier": "^3.7.0"
+  }
+}
